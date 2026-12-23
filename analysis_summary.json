@@ -1,0 +1,478 @@
+{
+  "raw_rows": 1067371,
+  "invalid_dates_removed": 0,
+  "duplicate_rows_removed": 34335,
+  "missing_customer_id_removed": 235151,
+  "cancelled_rows_removed": 18390,
+  "invalid_qty_price_removed": 70,
+  "cleaned_rows": 779425,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-09",
+  "snapshot_date": "2011-12-10",
+  "total_customers": 5878,
+  "total_invoices": 36969,
+  "total_countries": 41,
+  "total_revenue": 17374804.25,
+  "avg_customer_value": 2955.9,
+  "churned_customers": 2989,
+  "churn_rate_pct": 50.85,
+  "segments": [
+    {
+      "Segment": "Champions",
+      "Customers": 1297,
+      "Total_Revenue": 11859591.49,
+      "Avg_Customer_Value": 9143.86,
+      "Avg_Recency": 19.96,
+      "Avg_Frequency": 17.11,
+      "Avg_R": 4.57,
+      "Avg_F": 4.69,
+      "Avg_M": 4.65,
+      "Churned_Customers": 0,
+      "Revenue_Share_Pct": 68.26,
+      "Customer_Share_Pct": 22.07,
+      "Churn_Rate_Pct": 0.0
+    },
+    {
+      "Segment": "Loyal",
+      "Customers": 1406,
+      "Total_Revenue": 2674784.99,
+      "Avg_Customer_Value": 1902.41,
+      "Avg_Recency": 71.29,
+      "Avg_Frequency": 5.43,
+      "Avg_R": 3.65,
+      "Avg_F": 3.65,
+      "Avg_M": 3.36,
+      "Churned_Customers": 442,
+      "Revenue_Share_Pct": 15.39,
+      "Customer_Share_Pct": 23.92,
+      "Churn_Rate_Pct": 31.44
+    },
+    {
+      "Segment": "At Risk",
+      "Customers": 824,
+      "Total_Revenue": 1589384.31,
+      "Avg_Customer_Value": 1928.86,
+      "Avg_Recency": 369.1,
+      "Avg_Frequency": 4.94,
+      "Avg_R": 1.67,
+      "Avg_F": 3.51,
+      "Avg_M": 3.22,
+      "Churned_Customers": 824,
+      "Revenue_Share_Pct": 9.15,
+      "Customer_Share_Pct": 14.02,
+      "Churn_Rate_Pct": 100.0
+    },
+    {
+      "Segment": "Lost",
+      "Customers": 1523,
+      "Total_Revenue": 654426.7,
+      "Avg_Customer_Value": 429.7,
+      "Avg_Recency": 459.28,
+      "Avg_Frequency": 1.25,
+      "Avg_R": 1.41,
+      "Avg_F": 1.46,
+      "Avg_M": 1.7,
+      "Churned_Customers": 1523,
+      "Revenue_Share_Pct": 3.77,
+      "Customer_Share_Pct": 25.91,
+      "Churn_Rate_Pct": 100.0
+    },
+    {
+      "Segment": "New",
+      "Customers": 443,
+      "Total_Revenue": 392267.02,
+      "Avg_Customer_Value": 885.48,
+      "Avg_Recency": 28.11,
+      "Avg_Frequency": 1.46,
+      "Avg_R": 4.37,
+      "Avg_F": 1.62,
+      "Avg_M": 1.98,
+      "Churned_Customers": 0,
+      "Revenue_Share_Pct": 2.26,
+      "Customer_Share_Pct": 7.54,
+      "Churn_Rate_Pct": 0.0
+    },
+    {
+      "Segment": "Needs Attention",
+      "Customers": 385,
+      "Total_Revenue": 204349.74,
+      "Avg_Customer_Value": 530.78,
+      "Avg_Recency": 107.11,
+      "Avg_Frequency": 1.36,
+      "Avg_R": 3.0,
+      "Avg_F": 1.5,
+      "Avg_M": 1.99,
+      "Churned_Customers": 200,
+      "Revenue_Share_Pct": 1.18,
+      "Customer_Share_Pct": 6.55,
+      "Churn_Rate_Pct": 51.95
+    }
+  ],
+  "monthly": [
+    {
+      "YearMonth": "2009-12",
+      "Year": 2009,
+      "Quarter": 4,
+      "Month": 12,
+      "Revenue": 683504.01,
+      "Orders": 1512,
+      "Customers": 955
+    },
+    {
+      "YearMonth": "2010-01",
+      "Year": 2010,
+      "Quarter": 1,
+      "Month": 1,
+      "Revenue": 555802.67,
+      "Orders": 1011,
+      "Customers": 720
+    },
+    {
+      "YearMonth": "2010-02",
+      "Year": 2010,
+      "Quarter": 1,
+      "Month": 2,
+      "Revenue": 504558.95,
+      "Orders": 1104,
+      "Customers": 772
+    },
+    {
+      "YearMonth": "2010-03",
+      "Year": 2010,
+      "Quarter": 1,
+      "Month": 3,
+      "Revenue": 696978.47,
+      "Orders": 1524,
+      "Customers": 1057
+    },
+    {
+      "YearMonth": "2010-04",
+      "Year": 2010,
+      "Quarter": 2,
+      "Month": 4,
+      "Revenue": 591982.0,
+      "Orders": 1329,
+      "Customers": 942
+    },
+    {
+      "YearMonth": "2010-05",
+      "Year": 2010,
+      "Quarter": 2,
+      "Month": 5,
+      "Revenue": 597833.38,
+      "Orders": 1377,
+      "Customers": 966
+    },
+    {
+      "YearMonth": "2010-06",
+      "Year": 2010,
+      "Quarter": 2,
+      "Month": 6,
+      "Revenue": 636371.13,
+      "Orders": 1497,
+      "Customers": 1041
+    },
+    {
+      "YearMonth": "2010-07",
+      "Year": 2010,
+      "Quarter": 3,
+      "Month": 7,
+      "Revenue": 589736.17,
+      "Orders": 1381,
+      "Customers": 928
+    },
+    {
+      "YearMonth": "2010-08",
+      "Year": 2010,
+      "Quarter": 3,
+      "Month": 8,
+      "Revenue": 602224.6,
+      "Orders": 1293,
+      "Customers": 911
+    },
+    {
+      "YearMonth": "2010-09",
+      "Year": 2010,
+      "Quarter": 3,
+      "Month": 9,
+      "Revenue": 829013.95,
+      "Orders": 1689,
+      "Customers": 1145
+    },
+    {
+      "YearMonth": "2010-10",
+      "Year": 2010,
+      "Quarter": 4,
+      "Month": 10,
+      "Revenue": 1033112.01,
+      "Orders": 2133,
+      "Customers": 1497
+    },
+    {
+      "YearMonth": "2010-11",
+      "Year": 2010,
+      "Quarter": 4,
+      "Month": 11,
+      "Revenue": 1166460.02,
+      "Orders": 2587,
+      "Customers": 1607
+    },
+    {
+      "YearMonth": "2010-12",
+      "Year": 2010,
+      "Quarter": 4,
+      "Month": 12,
+      "Revenue": 570422.73,
+      "Orders": 1400,
+      "Customers": 885
+    },
+    {
+      "YearMonth": "2011-01",
+      "Year": 2011,
+      "Quarter": 1,
+      "Month": 1,
+      "Revenue": 568101.31,
+      "Orders": 987,
+      "Customers": 741
+    },
+    {
+      "YearMonth": "2011-02",
+      "Year": 2011,
+      "Quarter": 1,
+      "Month": 2,
+      "Revenue": 446084.92,
+      "Orders": 997,
+      "Customers": 758
+    },
+    {
+      "YearMonth": "2011-03",
+      "Year": 2011,
+      "Quarter": 1,
+      "Month": 3,
+      "Revenue": 594081.76,
+      "Orders": 1321,
+      "Customers": 974
+    },
+    {
+      "YearMonth": "2011-04",
+      "Year": 2011,
+      "Quarter": 2,
+      "Month": 4,
+      "Revenue": 468374.33,
+      "Orders": 1149,
+      "Customers": 856
+    },
+    {
+      "YearMonth": "2011-05",
+      "Year": 2011,
+      "Quarter": 2,
+      "Month": 5,
+      "Revenue": 677355.15,
+      "Orders": 1555,
+      "Customers": 1056
+    },
+    {
+      "YearMonth": "2011-06",
+      "Year": 2011,
+      "Quarter": 2,
+      "Month": 6,
+      "Revenue": 660046.05,
+      "Orders": 1393,
+      "Customers": 991
+    },
+    {
+      "YearMonth": "2011-07",
+      "Year": 2011,
+      "Quarter": 3,
+      "Month": 7,
+      "Revenue": 598962.9,
+      "Orders": 1331,
+      "Customers": 949
+    },
+    {
+      "YearMonth": "2011-08",
+      "Year": 2011,
+      "Quarter": 3,
+      "Month": 8,
+      "Revenue": 644051.04,
+      "Orders": 1280,
+      "Customers": 935
+    },
+    {
+      "YearMonth": "2011-09",
+      "Year": 2011,
+      "Quarter": 3,
+      "Month": 9,
+      "Revenue": 950690.2,
+      "Orders": 1755,
+      "Customers": 1266
+    },
+    {
+      "YearMonth": "2011-10",
+      "Year": 2011,
+      "Quarter": 4,
+      "Month": 10,
+      "Revenue": 1035642.45,
+      "Orders": 1929,
+      "Customers": 1364
+    },
+    {
+      "YearMonth": "2011-11",
+      "Year": 2011,
+      "Quarter": 4,
+      "Month": 11,
+      "Revenue": 1156205.61,
+      "Orders": 2657,
+      "Customers": 1664
+    },
+    {
+      "YearMonth": "2011-12",
+      "Year": 2011,
+      "Quarter": 4,
+      "Month": 12,
+      "Revenue": 517208.44,
+      "Orders": 778,
+      "Customers": 615
+    }
+  ],
+  "top_countries": [
+    {
+      "Country": "United Kingdom",
+      "Customers": 5350,
+      "Total_Revenue": 14389436.46,
+      "Avg_Customer_Value": 2689.61,
+      "Churned_Customers": 2737,
+      "Churn_Rate_Pct": 51.16
+    },
+    {
+      "Country": "EIRE",
+      "Customers": 4,
+      "Total_Revenue": 616368.98,
+      "Avg_Customer_Value": 154092.24,
+      "Churned_Customers": 2,
+      "Churn_Rate_Pct": 50.0
+    },
+    {
+      "Country": "Netherlands",
+      "Customers": 22,
+      "Total_Revenue": 554038.09,
+      "Avg_Customer_Value": 25183.55,
+      "Churned_Customers": 16,
+      "Churn_Rate_Pct": 72.73
+    },
+    {
+      "Country": "Germany",
+      "Customers": 106,
+      "Total_Revenue": 424922.66,
+      "Avg_Customer_Value": 4008.7,
+      "Churned_Customers": 37,
+      "Churn_Rate_Pct": 34.91
+    },
+    {
+      "Country": "France",
+      "Customers": 95,
+      "Total_Revenue": 349107.36,
+      "Avg_Customer_Value": 3674.81,
+      "Churned_Customers": 34,
+      "Churn_Rate_Pct": 35.79
+    },
+    {
+      "Country": "Australia",
+      "Customers": 14,
+      "Total_Revenue": 169207.79,
+      "Avg_Customer_Value": 12086.27,
+      "Churned_Customers": 8,
+      "Churn_Rate_Pct": 57.14
+    },
+    {
+      "Country": "Spain",
+      "Customers": 38,
+      "Total_Revenue": 106684.82,
+      "Avg_Customer_Value": 2807.5,
+      "Churned_Customers": 18,
+      "Churn_Rate_Pct": 47.37
+    },
+    {
+      "Country": "Switzerland",
+      "Customers": 22,
+      "Total_Revenue": 103262.74,
+      "Avg_Customer_Value": 4693.76,
+      "Churned_Customers": 10,
+      "Churn_Rate_Pct": 45.45
+    },
+    {
+      "Country": "Sweden",
+      "Customers": 19,
+      "Total_Revenue": 91515.82,
+      "Avg_Customer_Value": 4816.62,
+      "Churned_Customers": 14,
+      "Churn_Rate_Pct": 73.68
+    },
+    {
+      "Country": "Denmark",
+      "Customers": 9,
+      "Total_Revenue": 67059.87,
+      "Avg_Customer_Value": 7451.1,
+      "Churned_Customers": 1,
+      "Churn_Rate_Pct": 11.11
+    },
+    {
+      "Country": "Belgium",
+      "Customers": 28,
+      "Total_Revenue": 65252.55,
+      "Avg_Customer_Value": 2330.45,
+      "Churned_Customers": 11,
+      "Churn_Rate_Pct": 39.29
+    },
+    {
+      "Country": "Norway",
+      "Customers": 13,
+      "Total_Revenue": 56322.5,
+      "Avg_Customer_Value": 4332.5,
+      "Churned_Customers": 5,
+      "Churn_Rate_Pct": 38.46
+    }
+  ],
+  "yearly": [
+    {
+      "Year": 2009,
+      "Revenue": 683504.01,
+      "Orders": 1512,
+      "Customers": 955
+    },
+    {
+      "Year": 2010,
+      "Revenue": 8374496.08,
+      "Orders": 18325,
+      "Customers": 4231
+    },
+    {
+      "Year": 2011,
+      "Revenue": 8316804.16,
+      "Orders": 17132,
+      "Customers": 4219
+    }
+  ],
+  "quarterly": [
+    {
+      "Quarter": 1,
+      "Revenue": 3365608.08,
+      "Orders": 6944
+    },
+    {
+      "Quarter": 2,
+      "Revenue": 3631962.04,
+      "Orders": 8300
+    },
+    {
+      "Quarter": 3,
+      "Revenue": 4214678.86,
+      "Orders": 8729
+    },
+    {
+      "Quarter": 4,
+      "Revenue": 6162555.27,
+      "Orders": 12996
+    }
+  ]
+}

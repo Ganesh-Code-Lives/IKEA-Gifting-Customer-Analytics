@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+<rect width="760" height="320" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="0" y="0" width="760" height="6" rx="3" fill="#0058A3"/>
+<rect x="0" y="0" width="140" height="6" rx="3" fill="#FFDB00"/>
+<text x="28" y="38" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#002C52">Monthly Revenue Trend (Dec 2009 – Dec 2011)</text>
+<text x="28" y="58" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748b">Clear Q4 seasonal peaks driven by holiday gifting demand (Nov 2010 &amp; Nov 2011)</text>
+<line x1="64" y1="264.0" x2="728" y2="264.0" stroke="#e2e8f0" stroke-dasharray="4,4"/><text x="54" y="268.0" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#64748b">£0.0M</text>
+<line x1="64" y1="210.1" x2="728" y2="210.1" stroke="#e2e8f0" stroke-dasharray="4,4"/><text x="54" y="214.1" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#64748b">£0.4M</text>
+<line x1="64" y1="156.2" x2="728" y2="156.2" stroke="#e2e8f0" stroke-dasharray="4,4"/><text x="54" y="160.2" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#64748b">£0.8M</text>
+<line x1="64" y1="102.3" x2="728" y2="102.3" stroke="#e2e8f0" stroke-dasharray="4,4"/><text x="54" y="106.3" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#64748b">£1.2M</text>
+<path d="M 64.0 171.9 L 91.7 189.1 L 119.3 196.0 L 147.0 170.1 L 174.7 184.2 L 202.3 183.5 L 230.0 178.3 L 257.7 184.6 L 285.3 182.9 L 313.0 152.3 L 340.7 124.8 L 368.3 106.9 L 396.0 187.2 L 423.7 187.5 L 451.3 203.9 L 479.0 184.0 L 506.7 200.9 L 534.3 172.7 L 562.0 175.1 L 589.7 183.3 L 617.3 177.2 L 645.0 135.9 L 672.7 124.5 L 700.3 108.2 L 728.0 194.3 L 728.0 264.0 L 64.0 264.0 Z" fill="#0058A3" fill-opacity="0.12"/>
+<path d="M 64.0 171.9 L 91.7 189.1 L 119.3 196.0 L 147.0 170.1 L 174.7 184.2 L 202.3 183.5 L 230.0 178.3 L 257.7 184.6 L 285.3 182.9 L 313.0 152.3 L 340.7 124.8 L 368.3 106.9 L 396.0 187.2 L 423.7 187.5 L 451.3 203.9 L 479.0 184.0 L 506.7 200.9 L 534.3 172.7 L 562.0 175.1 L 589.7 183.3 L 617.3 177.2 L 645.0 135.9 L 672.7 124.5 L 700.3 108.2 L 728.0 194.3" fill="none" stroke="#0058A3" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="64.0" cy="171.9" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="64.0" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2009-12</text>
+<circle cx="91.7" cy="189.1" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="119.3" cy="196.0" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="147.0" cy="170.1" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="174.7" cy="184.2" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="174.7" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2010-04</text>
+<circle cx="202.3" cy="183.5" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="230.0" cy="178.3" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="257.7" cy="184.6" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="285.3" cy="182.9" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="285.3" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2010-08</text>
+<circle cx="313.0" cy="152.3" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="340.7" cy="124.8" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="368.3" cy="106.9" r="5" fill="#FFDB00" stroke="#002C52" stroke-width="1.5"/>
+<text x="368.3" y="96.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#002C52">£1.17M</text>
+<circle cx="396.0" cy="187.2" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="396.0" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2010-12</text>
+<circle cx="423.7" cy="187.5" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="451.3" cy="203.9" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="479.0" cy="184.0" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="506.7" cy="200.9" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="506.7" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2011-04</text>
+<circle cx="534.3" cy="172.7" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="562.0" cy="175.1" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="589.7" cy="183.3" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="617.3" cy="177.2" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="617.3" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2011-08</text>
+<circle cx="645.0" cy="135.9" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="672.7" cy="124.5" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="700.3" cy="108.2" r="5" fill="#FFDB00" stroke="#002C52" stroke-width="1.5"/>
+<text x="700.3" y="98.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#002C52">£1.16M</text>
+<circle cx="728.0" cy="194.3" r="3" fill="#0058A3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="728.0" y="284" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" fill="#64748b">2011-12</text>
+</svg>
